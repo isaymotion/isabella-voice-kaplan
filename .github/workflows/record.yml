@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       max-parallel: 10
       matrix:
-        chapter: ${{ fromJSON(inputs.chapters || '["ch23-5"]') }}
+        chapter: ${{ fromJSON(inputs.chapters || '["ch16","ch02","ch04","ch22","ch01","ch20","ch15","ch05","ch21-2","ch03","ch18","ch21-1","ch07","ch21-3","ch23-1","ch19","ch21-0","ch06","ch21-7","ch12","ch17","ch23-8","ch13","ch21-4","ch08","ch09","ch23-3","ch11","ch21-10","ch21-11","ch21-8","ch23-12","ch23-2","ch21-6","ch23-4","ch10","ch14","ch23-7","ch23-9","ch23-10","ch21-5","ch23-11","ch21-9","ch23-6","ch23-5"]') }}
     steps:
       - name: Get the app, the tools and this repo
         env: { TOKEN: '${{ github.token }}' }
